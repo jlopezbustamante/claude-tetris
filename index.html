@@ -9,6 +9,30 @@
 <body>
   <h1 class="title">TETRIS</h1>
   <div class="wrapper">
+    <div id="start-screen" class="overlay">
+      <div class="overlay-box start-box">
+        <p id="start-title">TETRIS</p>
+        <div class="records-block">
+          <span class="label">MEJORES PUNTUACIONES</span>
+          <div id="start-records" class="records"></div>
+        </div>
+        <div class="records-stats">
+          <div class="stat">
+            <span class="label">MEJOR COMBO</span>
+            <span class="stat-value" id="start-combo">0</span>
+          </div>
+          <div class="stat">
+            <span class="label">LÍNEAS MÁXIMAS</span>
+            <span class="stat-value" id="start-lines">0</span>
+          </div>
+        </div>
+        <div class="start-actions">
+          <button id="play-btn" type="button">Jugar</button>
+          <button id="reset-records-btn" type="button">Resetear récords</button>
+        </div>
+      </div>
+    </div>
+
     <div class="game-container">
       <canvas id="board" width="300" height="600"></canvas>
 
@@ -53,6 +77,14 @@
       <div class="overlay-box">
         <p id="overlay-title">GAME OVER</p>
         <p id="overlay-score"></p>
+        <div id="name-entry" hidden>
+          <label class="label" for="player-name">¡RÉCORD! ESCRIBE TU NOMBRE</label>
+          <div class="name-row">
+            <input id="player-name" type="text" maxlength="12" autocomplete="off" placeholder="ANÓNIMO" />
+            <button id="save-record-btn" type="button">Guardar</button>
+          </div>
+        </div>
+        <div id="records-list" class="records"></div>
         <button id="restart-btn">Reiniciar</button>
       </div>
     </div>
