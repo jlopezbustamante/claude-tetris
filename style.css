@@ -501,3 +501,43 @@ kbd {
 #save-record-btn:hover {
   background: var(--accent-hover);
 }
+
+/* ---- Skins ---- */
+#skin-select {
+  background: var(--kbd-bg);
+  color: var(--text);
+  border: 1px solid var(--kbd-border);
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+#skin-select:hover {
+  border-color: var(--accent);
+}
+
+/* La skin Neon necesita fondo negro en ambos temas */
+[data-skin="neon"],
+[data-skin="neon"][data-theme="light"] {
+  --board-bg: #05050a;
+}
+
+/* Pastel y Pixel art ajustan el fondo del tablero a su paleta */
+[data-skin="pastel"] {
+  --board-bg: #22222c;
+}
+
+[data-skin="pastel"][data-theme="light"] {
+  --board-bg: #fdfcff;
+}
+
+[data-skin="pixel"] {
+  --board-bg: #14141c;
+}
+
+[data-skin="pixel"][data-theme="light"] {
+  --board-bg: #f7f7fb;
+}
