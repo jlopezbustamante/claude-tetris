@@ -766,6 +766,10 @@ playerNameInput.addEventListener('keydown', e => {
     e.preventDefault();
     saveCurrentRecord();
   }
+  // Espacio es la tecla de caída rápida: al morir con ella, las pulsaciones
+  // sobrantes caían en este campo y lo llenaban de espacios hasta el maxlength,
+  // dejando sin escribir el nombre. Se descartan los espacios por delante.
+  if (e.key === ' ' && playerNameInput.value.trim() === '') e.preventDefault();
 });
 
 function applyTheme(theme) {
